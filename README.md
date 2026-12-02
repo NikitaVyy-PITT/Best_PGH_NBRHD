@@ -1,8 +1,9 @@
 # Best_PGH_NBRHD
 A project based on recognizing the best Pittsburgh neighborhood based on livability. 
 
-Team Neighbor Deciders
+Team Neighbor Deciders - Group 16
 Nikita Vyshnevskii - NIV124@pitt.edu
+
 Santino
 
 Big-Ideas-Final-NikitaV: Belongs to Nikita Vyshnevskii and talks about the diversity sub metric and housing sub metric (since there are 2 people in this group the housing sub metric was worked on by both of us in my notebook)
